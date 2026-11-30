@@ -80,7 +80,10 @@ patients %>%
     sex %in% c("M", "F")
   )
 
-
+patients %>% 
+  filter(
+    age %in% c(23,45)
+  )
 
 #.....................select() column
 # select only age sex and bmi
