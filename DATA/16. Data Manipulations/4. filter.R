@@ -1,5 +1,7 @@
 #filter() selects observations/rows according to a condition.
 
+
+
 #Basic syntax:
 #filter(data, condition)
 
@@ -44,6 +46,8 @@ patients %>%
     diagnosis == "Appendicitis" |
       diagnosis == "Cholecystitis"
   )
+
+
 #i would prefer
 patients %>%
   filter(
@@ -51,10 +55,11 @@ patients %>%
   )
 
 
+
 #select male more than 50 years with diabetes
 patients %>%
   filter(
     age >50 &
-      sex == "M" &
-      diagnosis == "Diabetes"
+    sex == "M" &
+    diagnosis == "Diabetes"
   )
